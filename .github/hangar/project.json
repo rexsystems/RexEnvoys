@@ -1,0 +1,26 @@
+{
+  "name": "RexEnvoys",
+  "repo": "rexsystems/RexEnvoys",
+  "description": "Supply crate events for Paper, Purpur, and Folia",
+  "category": "gameplay",
+  "keywords": [
+    "envoys",
+    "supplydrop",
+    "events",
+    "crates"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
